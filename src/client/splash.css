@@ -1,0 +1,25 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Trebuchet MS', 'Segoe UI', system-ui, sans-serif; }
+html, body { height: 100%; }
+body {
+  display: grid; place-items: center; color: #fff;
+  background: linear-gradient(180deg, #ff9f43 0%, #ff6b6b 38%, #7b5cff 100%);
+}
+.card { text-align: center; padding: 14px; display: grid; gap: 8px; justify-items: center; }
+h1 { font-size: 2rem; letter-spacing: .02em; text-shadow: 0 3px 0 rgba(0,0,0,.18); }
+.tag { font-size: .95rem; opacity: .95; }
+.logo { display: flex; gap: 6px; margin-bottom: 2px; }
+.t {
+  display: grid; place-items: center; width: 40px; height: 40px; border-radius: 10px;
+  font-style: normal; font-size: 24px; font-weight: 800; box-shadow: 0 4px 0 rgba(0,0,0,.22);
+}
+.a { background: #00d4a6; transform: rotate(-90deg); }
+.b { background: #ffd23f; color: #5b3a00; transform: rotate(0deg); }
+.c { background: #ff4d8d; transform: rotate(90deg); }
+.go {
+  margin-top: 6px; border: 0; border-radius: 14px; padding: 11px 22px; font-size: 1.05rem; font-weight: 800;
+  color: #3b1d00; background: #ffe45e; box-shadow: 0 5px 0 #c99a00; cursor: pointer;
+}
+.go:active { transform: translateY(3px); box-shadow: 0 2px 0 #c99a00; }
+.meta { font-size: .8rem; opacity: .95; min-height: 1.1em; }
+
+.board { font-size: .72rem; font-weight: 800; margin: 2px 0 0; min-height: 1em; }

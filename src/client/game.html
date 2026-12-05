@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" />
+    <link rel="stylesheet" href="game.css" />
+    <title>Arrow Storm</title>
+  </head>
+  <body>
+    <canvas id="bg"></canvas>
+    <div id="hud">
+      <span class="chip" id="chip-beat">Beat 1</span>
+      <span class="chip" id="chip-left">Left 0</span>
+      <span class="chip warn" id="chip-stones">Stones 0</span>
+    </div>
+    <div id="hint">Tap a free arrow. Dodge the shadows.</div>
+    <div id="toast"></div>
+    <section id="result" hidden>
+      <h2 id="res-title"></h2>
+      <div id="res-stars"></div>
+      <pre id="res-grid"></pre>
+      <p id="res-meta"></p>
+      <div class="row">
+        <button id="btn-copy">Copy result</button>
+        <button id="btn-again">Replay</button>
+      </div>
+    </section>
+    <script type="module" src="game.ts"></script>
+  </body>
+</html>
